@@ -17,4 +17,8 @@
 | [1661-average-time-of-process-per-machine](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
