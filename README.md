@@ -21,5 +21,14 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/0507-perfect-number) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ChitranshMishra-GiT/https-github.com-ChitranshMishra-GiT-Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
